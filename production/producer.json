@@ -1,0 +1,21 @@
+{
+  "writer": "agy",
+  "writer_model": "gemini-4-neon-high",
+  "writer_fallback": true,
+  "claude_writer_model": "sonnet",
+  "claude_reviewer_model": "opus",
+  "reviewer": "claude",
+  "reviewer_model": "claude-opus-5-5-high",
+  "reviewer_fallback": true,
+  "voice_engine": "nano",
+  "send_threshold": 8.0,
+  "max_audit_rounds": 3,
+  "max_pending_reviews": 1,
+  "paused": false,
+  "look": "a4",
+  "min_available_ram_mb": 3200,
+  "torch_threads": 4,
+  "supervisor": true,
+  "audio_library": "builtin",
+  "audio_online": false
+}

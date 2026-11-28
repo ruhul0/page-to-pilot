@@ -1,0 +1,35 @@
+Studio hosting: standalone Docker Compose, managed outside an app platform.
+Public address: https://studio.example.com  (replace with your own domain)
+Dashboard password: existing .secrets/studio_login.txt (never commit).
+
+Run from ~/page-to-pilot:
+  deploy/run-studio.sh
+
+The existing cron entries call this at boot and every five minutes.
+Containers btp-studio and btp-studio-acme have no host-published ports.
+Traefik reaches them by Docker DNS on the existing proxy network.
+Route source: deploy/studio-traefik.yml
+Installed route: /etc/dokploy/traefik/dynamic/btp-studio.yml
+Traefik web entrypoint has allowACMEByPass: true for certificate validation.
+
+Certificate: /etc/letsencrypt/live/studio.example.com
+Certbot uses webroot /var/lib/btp-studio-acme and the existing certbot timer.
+Renewal deploy hook: /etc/letsencrypt/renewal-hooks/deploy/btp-studio
+Hook source: deploy/studio-cert-renew.sh
+The hook copies certificates to Traefik and triggers a live reload.
+
+Cloudflare Tunnel is no longer used. DNS still points directly at the host.
+Migration backups: state/studio-migration-backup/
+
+Studio control plane:
+- The web container reads production data and writes only state/studio/.
+- Host daemon: .venv/bin/python -m autopipeline.studio_control --root "$PWD"
+- run-studio.sh keeps that daemon alive alongside the standalone containers.
+- Actions are persisted as jobs; running jobs interrupted by a restart need inspection.
+- Uploaded PDFs (50 MB maximum) are parsed with pypdf on the host.
+- Image-only documents are marked needs_ocr; searchable PDFs can be adapted by page range.
+- Scripts remain drafts until Build is explicitly requested.
+- Archive preserves media. Permanent deletion requires the exact item ID and refuses approved uploads.
+- Authentication counters and hashed sessions persist in state/studio/auth.sqlite3.
+- Rule edits preserve backups and detect concurrent modifications; AI suggestions require Apply.
+- Production refuses Telegram delivery below the quality threshold or if the audit is unavailable.

@@ -1,0 +1,28 @@
+http:
+  routers:
+    btp-studio-acme:
+      entryPoints: [web]
+      rule: "Host(`studio.example.com`) && PathPrefix(`/.well-known/acme-challenge/`)"
+      priority: 1000
+      service: btp-studio-acme
+    btp-studio-http:
+      entryPoints: [web]
+      rule: "Host(`studio.example.com`)"
+      service: btp-studio
+      middlewares: [redirect-to-https]
+    btp-studio-https:
+      entryPoints: [websecure]
+      rule: "Host(`studio.example.com`)"
+      service: btp-studio
+      tls:
+        certResolver: letsencrypt
+  services:
+    btp-studio-acme:
+      loadBalancer:
+        servers:
+          - url: "http://btp-studio-acme:8080"
+    btp-studio:
+      loadBalancer:
+        servers:
+          - url: "http://btp-studio:8787"
+        passHostHeader: true

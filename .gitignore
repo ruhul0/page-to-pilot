@@ -1,0 +1,26 @@
+# code + prompts only; never media, models, secrets or state
+.secrets/
+.env
+.env.*
+.venv/
+.voice-venv/
+.qwen-venv/
+state/
+models/
+vendor/
+tools/
+sfx-cache/
+sfx-packs/
+books/
+scratch/
+production/*/
+*.mp4
+*.m4a
+*.wav
+*.mp3
+*.png
+*.jpg
+__pycache__/
+*.pdf
+node_modules/
+*.bak*

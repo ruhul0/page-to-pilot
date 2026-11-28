@@ -1,0 +1,81 @@
+services:
+  acme:
+    image: python:3.14-slim
+    container_name: btp-studio-acme
+    restart: unless-stopped
+    user: "1001:1001"
+    read_only: true
+    command: ["python", "-m", "http.server", "8080", "--bind", "0.0.0.0", "--directory", "/acme"]
+    volumes:
+      - /var/lib/btp-studio-acme:/acme:ro
+    networks: [proxy]
+    mem_limit: 64m
+    cpus: 0.1
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+  studio-api:
+    build:
+      context: ..
+      dockerfile: deploy/studio.Dockerfile
+    image: btp-studio-web:local
+    container_name: btp-studio-api
+    restart: unless-stopped
+    user: "1001:1001"
+    read_only: true
+    init: true
+    environment:
+      BIND: 0.0.0.0
+      PYTHONDONTWRITEBYTECODE: "1"
+    working_dir: /app
+    command: ["python", "-m", "autopipeline.dashboard", "--root", "/app", "--port", "8787"]
+    volumes:
+      - ../autopipeline:/app/autopipeline:ro
+      - ../production:/app/production:ro
+      - ../state:/app/state:ro
+      - ../state/studio:/app/state/studio:rw
+      - ../books:/app/books:ro
+      - ../.secrets/studio_login.txt:/app/.secrets/studio_login.txt:ro
+      - ../.secrets/studio-vault.key:/app/.secrets/studio-vault.key:ro
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    networks:
+      - proxy
+    mem_limit: 256m
+    cpus: 0.5
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8787/login', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+  studio:
+    build:
+      context: ../frontend
+      dockerfile: Dockerfile
+    image: btp-studio-next:local
+    container_name: btp-studio
+    restart: unless-stopped
+    init: true
+    depends_on:
+      studio-api:
+        condition: service_healthy
+    networks:
+      - proxy
+    mem_limit: 384m
+    cpus: 0.75
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8787/dashboard"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+networks:
+  proxy:
+    external: true
+    name: dokploy-network

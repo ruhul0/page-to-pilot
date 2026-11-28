@@ -1,0 +1,25 @@
+[Unit]
+Description=Page to Pilot Telegram review queue
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/page-to-pilot
+ExecStart=%h/page-to-pilot/.venv/bin/python -m autopipeline.cli worker
+Restart=on-failure
+RestartSec=30
+UMask=0077
+Nice=15
+CPUQuota=100%
+MemoryHigh=1536M
+MemoryMax=2G
+TasksMax=64
+NoNewPrivileges=true
+StandardOutput=journal
+StandardError=journal
+Environment=OMP_NUM_THREADS=1
+Environment=OPENBLAS_NUM_THREADS=1
+
+[Install]
+WantedBy=default.target

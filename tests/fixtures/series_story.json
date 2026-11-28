@@ -1,0 +1,1144 @@
+{
+ "title": "The Burnt Page | Beyond the Pages",
+ "setting": "Missouri Ozarks, 1932",
+ "source": "Story 4 of Taranath Tantrik by Taradas Bandyopadhyay",
+ "hook": {
+  "setup": "TWENTY-FIVE YEARS LATER, HE READ THE MISSING LINE...",
+  "payoff": "WHOEVER MAKES THE VOW DIES IN SIX MONTHS.",
+  "underline": "DIES IN SIX MONTHS."
+ },
+ "tags": [
+  "BeyondThePages",
+  "SupernaturalStory",
+  "AnimatedHorror",
+  "EmotionalStory",
+  "ShortFilm"
+ ],
+ "caption": "When eight-year-old Eli lay dying of a fever no doctor could name, his grandfather performed a forbidden blood rite from a family manuscript whose final page was burnt. Twenty-five years later, Eli read the missing line.\n\nTHE BURNT PAGE\nAn English supernatural-thriller adaptation of Story 4 from Taradas Bandyopadhyay's Taranath Tantrik. Character names and locations have been adapted. AI-assisted writing, artwork, animation, and synthetic voices.\n\nDid the demon cure Eli, or did his grandfather? Tell us below.\n\nBeyond the Pages — stories that follow you into the dark.\n\n#BeyondThePages #SupernaturalStory #AnimatedHorror #EmotionalStory #ShortFilm",
+ "segments": [
+  {
+   "role": "jack",
+   "emotion": "amused",
+   "intensity": 0.5,
+   "scene": "parlor",
+   "mood": "warm",
+   "sfx": "none",
+   "text": "Eli, you've told us about every haunted holler in Missouri. Tell us one about you. When you were a boy.",
+   "directed": "Eli, you've told us about every haunted holler in Missouri. [chuckle] Tell us one about you. When you were a boy.",
+   "stage": {
+    "shot": "wide",
+    "focus": "jack",
+    "actors": [
+     {
+      "role": "jack",
+      "pos": "left",
+      "pose": "lean-in",
+      "facing": "right"
+     },
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "seated",
+      "facing": "left"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "seated",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "warm",
+   "intensity": 0.5,
+   "scene": "parlor",
+   "mood": "warm",
+   "sfx": "none",
+   "text": "A boy? Jack, I wasn't born a drifter, you know... Though I'm flat out of tobacco tonight.",
+   "directed": "A boy? [chuckle] Jack, I wasn't born a drifter, you know... Though I'm flat out of tobacco tonight.",
+   "stage": {
+    "shot": "two",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "talk",
+      "facing": "right"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "seated",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "ben",
+   "emotion": "amused",
+   "intensity": 0.5,
+   "scene": "parlor",
+   "mood": "warm",
+   "sfx": "door_open",
+   "text": "Say no more. Here, a fresh pack from the corner store. Call it the storyteller's fee.",
+   "directed": "Say no more. [chuckle] Here, a fresh pack from the corner store. Call it the storyteller's fee.",
+   "stage": {
+    "shot": "two",
+    "focus": "ben",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "seated",
+      "facing": "right"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "laugh",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "warm",
+   "intensity": 0.6,
+   "scene": "parlor",
+   "mood": "warm",
+   "sfx": "none",
+   "text": "You dressed up charity in pretty words, Ben. I caught the trick. Thank you all the same.",
+   "directed": "[chuckle] You dressed up charity in pretty words, Ben. I caught the trick. Thank you all the same.",
+   "stage": {
+    "shot": "single",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "laugh",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "sad",
+   "intensity": 0.4,
+   "scene": "farm",
+   "mood": "warm",
+   "sfx": "birds",
+   "text": "I was eight. My grandfather ran our farm like a quiet king. Never raised his voice. Just lowered his pipe... and stared.",
+   "directed": "[sigh] I was eight. My grandfather ran our farm like a quiet king. Never raised his voice. Just lowered his pipe... and stared.",
+   "stage": {
+    "shot": "wide",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "right",
+      "pose": "arms-crossed",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "grave",
+   "intensity": 0.5,
+   "scene": "bedroom",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Then a fever came. Not high. Just... steady. It wouldn't break. Ten days. A month. Two months.",
+   "directed": "Then a fever came. Not high. Just... steady. [dramatic] It wouldn't break. Ten days. A month. Two months.",
+   "stage": {
+    "shot": "wide",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "crouch",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "clara",
+   "emotion": "fearful",
+   "intensity": 0.6,
+   "scene": "bedroom",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Doctor, please. You've seen him three times now. Just tell us what it is.",
+   "directed": "Doctor, please. [fear] You've seen him three times now. Just tell us what it is.",
+   "stage": {
+    "shot": "two",
+    "focus": "clara",
+    "actors": [
+     {
+      "role": "clara",
+      "pos": "left",
+      "pose": "warn",
+      "facing": "right"
+     },
+     {
+      "role": "deputy",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "deputy",
+   "emotion": "sad",
+   "intensity": 0.5,
+   "scene": "bedroom",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Ma'am, don't shame me further. It isn't typhoid. It isn't malaria. I don't know what it is.",
+   "directed": "[sigh] Ma'am, don't shame me further. It isn't typhoid. It isn't malaria. I don't know what it is.",
+   "stage": {
+    "shot": "single",
+    "focus": "deputy",
+    "actors": [
+     {
+      "role": "deputy",
+      "pos": "center",
+      "pose": "shrug",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "deputy",
+   "emotion": "sad",
+   "intensity": 0.4,
+   "scene": "bedroom",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "And I won't take your money for knowing nothing. Just pay my train fare home.",
+   "directed": "And I won't take your money for knowing nothing... [sigh] Just pay my train fare home.",
+   "stage": {
+    "shot": "two",
+    "focus": "deputy",
+    "actors": [
+     {
+      "role": "clara",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "deputy",
+      "pos": "right",
+      "pose": "talk",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "sad",
+   "intensity": 0.5,
+   "scene": "road",
+   "mood": "dusk",
+   "sfx": "footsteps",
+   "text": "They carried me twenty miles to a faith-healer. His tonic gave me cramps on top of the fever. Father tore the charm off my wrist.",
+   "directed": "They carried me twenty miles to a faith-healer. His tonic gave me cramps on top of the fever. [sigh] Father tore the charm off my wrist.",
+   "stage": {
+    "shot": "wide",
+    "focus": "thomas",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "thomas",
+      "pos": "right",
+      "pose": "walk",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "fearful",
+   "intensity": 0.6,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "One dusk I woke, and Mother was staring at me. Not talking. Just... staring. That's when I knew.",
+   "directed": "One dusk I woke, and Mother was staring at me. Not talking. Just... [whispering] staring. That's when I knew.",
+   "stage": {
+    "shot": "two",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "cower",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "grave",
+   "intensity": 0.6,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "creak",
+   "text": "Last night I found something in my grandfather's books. He practiced the old rites. This fever has a name.",
+   "directed": "Last night I found something in my grandfather's books. He practiced the old rites. [dramatic] This fever has a name.",
+   "stage": {
+    "shot": "wide",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "talk",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "center",
+      "pose": "idle",
+      "facing": "left"
+     },
+     {
+      "role": "thomas",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "clara",
+   "emotion": "fearful",
+   "intensity": 0.6,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "A name? What name, Walter? What on earth are you talking about?",
+   "directed": "A name? [fear] What name, Walter? What on earth are you talking about?",
+   "stage": {
+    "shot": "two",
+    "focus": "clara",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "right",
+      "pose": "recoil",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "grave",
+   "intensity": 0.7,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "The Fever-Demon. Worship him by the book's own rite, and the fever leaves the body.",
+   "directed": "[dramatic] The Fever-Demon. Worship him by the book's own rite, and the fever leaves the body.",
+   "stage": {
+    "shot": "single",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "center",
+      "pose": "warn",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "clara",
+   "emotion": "angry",
+   "intensity": 0.7,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "No. I never heard of such a god, and the name alone chills my blood. You'll not do it!",
+   "directed": "No. I never heard of such a god, and the name alone chills my blood. [angry] You'll not do it!",
+   "stage": {
+    "shot": "two",
+    "focus": "clara",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "right",
+      "pose": "point",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "angry",
+   "intensity": 0.7,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "You think I'd harm my own grandson? This is a holy man's writing. It can't be wrong!",
+   "directed": "[angry] You think I'd harm my own grandson? This is a holy man's writing. It can't be wrong!",
+   "stage": {
+    "shot": "two",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "hands-on-hips",
+      "facing": "right"
+     },
+     {
+      "role": "clara",
+      "pos": "right",
+      "pose": "recoil",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "curious",
+   "intensity": 0.4,
+   "scene": "bedroom",
+   "mood": "night",
+   "sfx": "none",
+   "text": "Odd luck, though. Half this last page is burnt. But see? The rite ends just before the burn.",
+   "directed": "Odd luck, though. Half this last page is burnt. [whispering] But see? The rite ends just before the burn.",
+   "stage": {
+    "shot": "single",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "center",
+      "pose": "lean-in",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "grave",
+   "intensity": 0.5,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "He hired Harlan the carver to build the idol outside, never in the house. When Grandfather described it, Harlan went gray.",
+   "directed": "He hired Harlan the carver to build the idol outside, never in the house. [dramatic] When Grandfather described it, Harlan went gray.",
+   "stage": {
+    "shot": "wide",
+    "focus": "youngman",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "far-left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "center",
+      "pose": "talk",
+      "facing": "right"
+     },
+     {
+      "role": "youngman",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "grave",
+   "intensity": 0.6,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Three heads. Six arms, six legs. A thick tail full of thorns. Black as pitch. Three red eyes, one in the forehead.",
+   "directed": "Three heads. Six arms, six legs. A thick tail full of thorns. Black as pitch. [dramatic] Three red eyes, one in the forehead.",
+   "stage": {
+    "shot": "two",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "point",
+      "facing": "right"
+     },
+     {
+      "role": "youngman",
+      "pos": "right",
+      "pose": "recoil",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "youngman",
+   "emotion": "fearful",
+   "intensity": 0.6,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "I can make it, sir. But... couldn't we leave this one alone? It don't sit right with me.",
+   "directed": "I can make it, sir. But... [fear] couldn't we leave this one alone? It don't sit right with me.",
+   "stage": {
+    "shot": "single",
+    "focus": "youngman",
+    "actors": [
+     {
+      "role": "youngman",
+      "pos": "center",
+      "pose": "cower",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "neutral",
+   "intensity": 0.3,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Grandmother forbade him to lead the rite himself. So he leaned on the poorest preacher in the county, Brother Amos.",
+   "directed": "Grandmother forbade him to lead the rite himself. So he leaned on the poorest preacher in the county, Brother Amos.",
+   "stage": {
+    "shot": "wide",
+    "focus": "crowe",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "far-left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "center",
+      "pose": "arms-crossed",
+      "facing": "right"
+     },
+     {
+      "role": "crowe",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "grave",
+   "intensity": 0.8,
+   "scene": "oak",
+   "mood": "night",
+   "sfx": "none",
+   "text": "After the rite, the idol isn't sunk in the creek. It's melted down. Not with water, Amos. With blood.",
+   "directed": "After the rite, the idol isn't sunk in the creek. It's melted down. Not with water, Amos. [whispering] With blood.",
+   "stage": {
+    "shot": "closeup",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "center",
+      "pose": "lean-in",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "crowe",
+   "emotion": "terrified",
+   "intensity": 0.7,
+   "scene": "oak",
+   "mood": "night",
+   "sfx": "none",
+   "text": "Blood? Lord have mercy, Walter... how many animals?",
+   "directed": "[gasp] Blood? Lord have mercy, Walter... how many animals?",
+   "stage": {
+    "shot": "two",
+    "focus": "crowe",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "crowe",
+      "pos": "right",
+      "pose": "recoil",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "elder",
+   "emotion": "sad",
+   "intensity": 0.7,
+   "scene": "oak",
+   "mood": "night",
+   "sfx": "none",
+   "text": "As many as it takes. Please, Amos. Don't refuse me. Without this, the boy won't live.",
+   "directed": "As many as it takes. [sigh] Please, Amos. Don't refuse me. Without this, the boy won't live.",
+   "stage": {
+    "shot": "two",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "elder",
+      "pos": "left",
+      "pose": "warn",
+      "facing": "right"
+     },
+     {
+      "role": "crowe",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "fearful",
+   "intensity": 0.6,
+   "scene": "farm",
+   "mood": "eerie",
+   "sfx": "water_splash",
+   "text": "New moon. A hundred and three fever. Father dunked me in the pond, and Grandfather sat me down before that thing.",
+   "directed": "New moon. A hundred and three fever. Father dunked me in the pond, [fear] and Grandfather sat me down before that thing.",
+   "stage": {
+    "shot": "wide",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "thomas",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "crouch",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "terrified",
+   "intensity": 0.8,
+   "scene": "farm",
+   "mood": "eerie",
+   "sfx": "impact",
+   "text": "The blade rose and fell. Blood ran down the idol. The paint melted, and the face... it grinned as it dissolved.",
+   "directed": "The blade rose and fell. Blood ran down the idol. The paint melted, and the face... [fear] it grinned as it dissolved.",
+   "stage": {
+    "shot": "two",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "cower",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "flash"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "grave",
+   "intensity": 0.6,
+   "scene": "farm",
+   "mood": "eerie",
+   "sfx": "footsteps",
+   "text": "The neighbors fled one by one. Only Grandfather stayed, holding me, till nothing was left but the bare wooden frame.",
+   "directed": "The neighbors fled one by one. [whispering] Only Grandfather stayed, holding me, till nothing was left but the bare wooden frame.",
+   "stage": {
+    "shot": "wide",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "crouch",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "right",
+      "pose": "crouch",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "happy",
+   "intensity": 0.6,
+   "scene": "farm",
+   "mood": "dawn",
+   "sfx": "birds",
+   "text": "Next morning, my fever was gone. Gone for good. Folks called Grandfather a wise man. He ordered fancy tobacco from St. Louis.",
+   "directed": "Next morning, my fever was gone. [laugh] Gone for good. Folks called Grandfather a wise man. He ordered fancy tobacco from St. Louis.",
+   "stage": {
+    "shot": "two",
+    "focus": "elder",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "laugh",
+      "facing": "right"
+     },
+     {
+      "role": "elder",
+      "pos": "right",
+      "pose": "hands-on-hips",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "sad",
+   "intensity": 0.7,
+   "scene": "bedroom",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Six months later, to the day, he died in his sleep. His thumb still pressed to his finger, counting prayers.",
+   "directed": "[sigh] Six months later, to the day, he died in his sleep. His thumb still pressed to his finger, counting prayers.",
+   "stage": {
+    "shot": "single",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "idle",
+      "facing": "right"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "grave",
+   "intensity": 0.5,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "Twenty-five years after, I sheltered with an old hermit. I mentioned the Fever-Demon. He went pale as chalk.",
+   "directed": "Twenty-five years after, I sheltered with an old hermit. I mentioned the Fever-Demon. [dramatic] He went pale as chalk.",
+   "stage": {
+    "shot": "wide",
+    "focus": "stranger",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "stranger",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "stranger",
+   "emotion": "surprised",
+   "intensity": 0.7,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "The Fever-Demon? Son, that's a terrible power. In whose name was the vow taken?",
+   "directed": "[surprised] The Fever-Demon? Son, that's a terrible power. In whose name was the vow taken?",
+   "stage": {
+    "shot": "single",
+    "focus": "stranger",
+    "actors": [
+     {
+      "role": "stranger",
+      "pos": "center",
+      "pose": "lean-in",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "curious",
+   "intensity": 0.4,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "My grandfather's. Father begged to take it himself, but Grandfather refused. Why?",
+   "directed": "My grandfather's. Father begged to take it himself, but Grandfather refused. Why?",
+   "stage": {
+    "shot": "two",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "talk",
+      "facing": "right"
+     },
+     {
+      "role": "stranger",
+      "pos": "right",
+      "pose": "idle",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "stranger",
+   "emotion": "grave",
+   "intensity": 0.6,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "And the book, son. Was the last page whole?",
+   "directed": "And the book, son. [whispering] Was the last page whole?",
+   "stage": {
+    "shot": "two",
+    "focus": "stranger",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "idle",
+      "facing": "right"
+     },
+     {
+      "role": "stranger",
+      "pos": "right",
+      "pose": "warn",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "neutral",
+   "intensity": 0.4,
+   "scene": "oak",
+   "mood": "dusk",
+   "sfx": "none",
+   "text": "No. Half of it was burnt. But it didn't matter. The rite ended before the burn.",
+   "directed": "No. Half of it was burnt. But it didn't matter... The rite ended before the burn.",
+   "stage": {
+    "shot": "single",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "shrug",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "stranger",
+   "emotion": "grave",
+   "intensity": 0.9,
+   "scene": "oak",
+   "mood": "night",
+   "sfx": "thunder",
+   "text": "It mattered. Here's my copy. Read the last line... whoever takes the vow dies within six months.",
+   "directed": "It mattered. Here's my copy. Read the last line... [dramatic] whoever takes the vow dies within six months.",
+   "stage": {
+    "shot": "closeup",
+    "focus": "stranger",
+    "actors": [
+     {
+      "role": "stranger",
+      "pos": "center",
+      "pose": "point",
+      "facing": "left"
+     }
+    ],
+    "transition": "flash"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "crying",
+   "intensity": 0.6,
+   "scene": "parlor",
+   "mood": "eerie",
+   "sfx": "none",
+   "text": "I told him he was wrong about one thing. Even with the page whole, Grandfather would've done it.",
+   "directed": "[sniff] I told him he was wrong about one thing. Even with the page whole, Grandfather would've done it.",
+   "stage": {
+    "shot": "wide",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "jack",
+      "pos": "left",
+      "pose": "seated",
+      "facing": "right"
+     },
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "seated",
+      "facing": "left"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "seated",
+      "facing": "left"
+     }
+    ],
+    "transition": "fade"
+   }
+  },
+  {
+   "role": "ben",
+   "emotion": "curious",
+   "intensity": 0.6,
+   "scene": "parlor",
+   "mood": "eerie",
+   "sfx": "none",
+   "text": "Eli... you're not saying he burnt that page... himself?",
+   "directed": "Eli... [whispering] you're not saying he burnt that page... himself?",
+   "stage": {
+    "shot": "two",
+    "focus": "ben",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "left",
+      "pose": "seated",
+      "facing": "right"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "lean-in",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "crying",
+   "intensity": 0.9,
+   "scene": "parlor",
+   "mood": "eerie",
+   "sfx": "none",
+   "text": "So nobody could read it and stop him. He loved me, Ben. He loved me that much.",
+   "directed": "So nobody could read it and stop him. [crying] He loved me, Ben. He loved me that much.",
+   "stage": {
+    "shot": "closeup",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "sob",
+      "facing": "right"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "jack",
+   "emotion": "sad",
+   "intensity": 0.5,
+   "scene": "parlor",
+   "mood": "eerie",
+   "sfx": "none",
+   "text": "For the first time, Ben and I didn't ask if it was true. We just sat there.",
+   "directed": "[sigh] For the first time, Ben and I didn't ask if it was true. We just sat there.",
+   "stage": {
+    "shot": "two",
+    "focus": "jack",
+    "actors": [
+     {
+      "role": "jack",
+      "pos": "left",
+      "pose": "seated",
+      "facing": "right"
+     },
+     {
+      "role": "ben",
+      "pos": "right",
+      "pose": "seated",
+      "facing": "left"
+     }
+    ],
+    "transition": "cut"
+   }
+  },
+  {
+   "role": "eli",
+   "emotion": "grave",
+   "intensity": 0.7,
+   "scene": "parlor",
+   "mood": "eerie",
+   "sfx": "creak",
+   "text": "One question I've never answered, boys... Did the demon cure me? Or did he?",
+   "directed": "One question I've never answered, boys... Did the demon cure me? [whispering] Or did he?",
+   "stage": {
+    "shot": "single",
+    "focus": "eli",
+    "actors": [
+     {
+      "role": "eli",
+      "pos": "center",
+      "pose": "lean-in",
+      "facing": "right"
+     }
+    ],
+    "transition": "fade"
+   }
+  }
+ ]
+}

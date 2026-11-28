@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@plugin "daisyui" { themes: studio --default; logs: false; }
+@plugin "daisyui/theme" {
+  name: "studio";
+  default: true;
+  color-scheme: dark;
+  --color-base-100: oklch(14% 0.018 265);
+  --color-base-200: oklch(11% 0.014 265);
+  --color-base-300: oklch(20% 0.024 265);
+  --color-base-content: oklch(96% 0.008 255);
+  --color-primary: oklch(62% 0.22 21);
+  --color-primary-content: oklch(98% 0.01 20);
+  --color-secondary: oklch(36% 0.12 280);
+  --color-secondary-content: oklch(98% 0.01 280);
+  --color-accent: oklch(72% 0.16 195);
+  --color-accent-content: oklch(14% 0.02 195);
+  --color-neutral: oklch(24% 0.02 265);
+  --color-neutral-content: oklch(95% 0.008 255);
+  --color-info: oklch(72% 0.15 235);
+  --color-success: oklch(72% 0.16 150);
+  --color-warning: oklch(80% 0.16 80);
+  --color-error: oklch(64% 0.22 25);
+  --radius-selector: 0.5rem;
+  --radius-field: 0.65rem;
+  --radius-box: 0.9rem;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 1px;
+  --depth: 1;
+  --noise: 0;
+}
+:root {
+  --background: 240 10% 4%; --foreground: 210 40% 98%;
+  --primary: 347 77% 50%; --primary-foreground: 0 0% 100%;
+  --secondary: 245 46% 20%; --secondary-foreground: 0 0% 100%;
+  --muted: 240 5% 12%; --muted-foreground: 215 16% 65%;
+  --accent: 245 46% 20%; --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%; --destructive-foreground: 0 0% 100%;
+  --border: 244 38% 34%; --input: 244 38% 34%; --ring: 0 0% 100%;
+  --radius: 0.75rem;
+}
+* { border-color: hsl(var(--border)); }
+html { color-scheme: dark; }
+body { background: hsl(var(--background)); color: hsl(var(--foreground)); }
+.nav-icon { display: inline-grid; flex: 0 0 auto; place-items: center; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+.skeleton-line{height:14px;border-radius:6px;margin:14px 0;background:linear-gradient(90deg,#12161f 25%,#191e29 50%,#12161f 75%);background-size:200% 100%;animation:skeleton-shimmer 1.4s ease-in-out infinite}
+.skeleton-line.wide{width:min(520px,80%);height:22px}.skeleton-line.narrow{width:38%}
+@keyframes skeleton-shimmer{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media (prefers-reduced-motion:reduce){.skeleton-line{animation:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
