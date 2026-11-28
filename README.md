@@ -10,6 +10,23 @@ explicit review approval — via Telegram or directly in Studio.
 
 > "Beyond the Pages" is the content brand produced with this software; this repository is the engine.
 
+## Screenshots
+
+Demo workspace with sample data (a fictional book, *The Lighthouse Keeper*) — no production data.
+
+<p align="center">
+  <img src="docs/screenshots/02-dashboard.png" width="49%" alt="Operations dashboard">
+  <img src="docs/screenshots/03-channel.png" width="49%" alt="Channel workspace overview">
+  <img src="docs/screenshots/04-series.png" width="49%" alt="Series and book library">
+  <img src="docs/screenshots/05-pipelines.png" width="49%" alt="Posting pipelines">
+  <img src="docs/screenshots/06-roles.png" width="49%" alt="Production roles">
+  <img src="docs/screenshots/07-settings.png" width="49%" alt="AI and direction settings">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/01-login.png" width="49%" alt="Sign in to Studio">
+</p>
+
 ## Features
 
 - **Studio web console** (`frontend/` + `autopipeline/dashboard.py`): upload a searchable PDF

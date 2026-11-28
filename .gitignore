@@ -19,6 +19,7 @@ production/*/
 *.wav
 *.mp3
 *.png
+!docs/screenshots/*.png
 *.jpg
 __pycache__/
 *.pdf
